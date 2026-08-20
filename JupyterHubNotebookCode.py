@@ -24,4 +24,4 @@ nyTaxi.printSchema()
 updatedNYTaxi = nyTaxi.withColumn("current_date", lit(datetime.now()))
 
 # Step 8 
-updatedNYTaxi.printSchema()
+# updatedNYTaxi.printSchema()
